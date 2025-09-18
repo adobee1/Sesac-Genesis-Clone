@@ -1,0 +1,54 @@
+*{box-sizing: border-box;}
+
+.box1{
+    width: 400px;
+    height: 180px;
+    border: 3px solid rgb(255, 134, 154);
+    padding: 20px 30px;
+}
+
+.box2{
+    width: 70%;
+    height: 150px;
+    border: 1px solid rgb(255, 36, 36);
+    padding: 20px 40px 50px;
+}
+
+.round{
+    border-radius: 25px;
+}
+
+.circle{
+    border-radius: 50%;
+}
+
+.box{
+    width: 200px;
+    height: 100px;
+    margin: 20px 30px;
+}
+
+.blue{
+    background-color: blue;
+    margin: 20px 30px 50px;
+}
+
+.red{
+    background-color: red;
+}
+
+.green{
+    background-color: greenyellow;
+}
+
+#wrapper{
+    width: 300px;
+}
+
+button{
+    border: 1px solid #ffa875;
+    border-radius: 25px;
+    margin: 10px 20px;
+    padding: 10px 20px;
+    background-color: rgb(150, 255, 255);
+}
